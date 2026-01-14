@@ -7,3 +7,5 @@ print("init")
 print("hey")
 
 print(".git")
+
+print("branch test")
